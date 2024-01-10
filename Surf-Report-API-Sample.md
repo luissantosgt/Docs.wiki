@@ -1,4 +1,4 @@
-[[_TOC_]]
+
 
 # Surfreport
 Contains information about surfing conditions, including the surf height, water temperature, wind, and tide. Also provides an overall recommendation about whether to go surfing.
